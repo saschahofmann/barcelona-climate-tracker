@@ -3653,6 +3653,14 @@
       "start_date": "2026-09-01",
       "days": 87,
       "complete": false
+    },
+    {
+      "file": "2027-DJF.json",
+      "season_year": 2027,
+      "season": "DJF",
+      "start_date": "2026-12-01",
+      "days": 2,
+      "complete": false
     }
   ]
 }
