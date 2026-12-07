@@ -1,0 +1,36 @@
+{
+  "season_year": 2027,
+  "season": "DJF",
+  "start_date": "2026-12-01",
+  "days": 1,
+  "complete": false,
+  "units": {
+    "tas": "degC",
+    "hurs": "%",
+    "pr": "mm"
+  },
+  "time": [
+    "2026-12-01"
+  ],
+  "tasmin": [
+    9.6
+  ],
+  "tasmean": [
+    11.7
+  ],
+  "tasmax": [
+    14.0
+  ],
+  "hursmin": [
+    75
+  ],
+  "hursmean": [
+    85
+  ],
+  "hursmax": [
+    92
+  ],
+  "prsum": [
+    0.7
+  ]
+}
